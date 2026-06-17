@@ -1,5 +1,3 @@
-# Data-classification-using-AI
-
 # PROJECT : DATA CLASSIFICATION USING AI
 
 # Objective
